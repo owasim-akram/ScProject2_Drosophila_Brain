@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.Rproj.user
+
+# R project: large data and session files
+data/
+outputs/rds/
+*.rds
+*.RData
+.RData
+.RDataTmp
+.Rhistory
+
+# R project: large data and session files
+data/
+outputs/rds/
+*.rds
+*.RData
+.RData
+.RDataTmp
+.Rhistory

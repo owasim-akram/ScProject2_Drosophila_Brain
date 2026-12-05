@@ -37,6 +37,9 @@ FeaturePlot(seu_obj, reduction = "pca", features = "percent_mito")
 DimHeatmap(seu_obj, dims = 1:12, cells = 500, balanced = TRUE)
 
 # elbow plot
-ElbowPlot(seu_obj, ndims = 50) +
-    geom_vline(xintercept = 30, linetype = "dashed", color = "red", linewidth = 1)
+p_elbow <- ElbowPlot(seu_obj, ndims = 50) +
+    geom_vline(xintercept = 30, linetype = "dashed", color = "red", linewidth = 1) +
+    ggtitle("PCA Elbow Plot (SCT)")
+ggsave("figures/02_elbow_plot.png", p_elbow, width = 7, height = 5, dpi = 300, bg = "white")
+
 saveRDS(seu_obj, "outputs/rds/dimred_data.rds")
